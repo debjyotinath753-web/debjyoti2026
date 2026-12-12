@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kalaghar: Handmade Indian Crafts from the Artisans Who Make Them</title>
+<meta name="description" content="Buy handmade Indian textiles, pottery, paintings, jewellery and home décor directly from the artisans who make them.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kalaghar: Handmade Indian Crafts">
+<meta property="og:description" content="Handmade textiles, pottery, paintings and jewellery from artisans across India.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"Kalaghar","description":"Handmade Indian crafts sold by the artisans who make them."}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yatra+One&family=Mukta:wght@400;600&display=swap">
+<style>
+:root{--ind:#14183f;--gold:#f0b429;--red:#c2331f;--grn:#1f6f54;--panel:#fbf3e0;--ink:#2a1f14;--mute:#6b5a45;--line:#e2d3b0}
+@media (prefers-color-scheme:dark){:root{--panel:#2b2437;--ink:#f6ead2;--mute:#c9b99a;--line:#4a3f5c}}
+*{box-sizing:border-box}
+body{margin:0;font:400 17px/1.55 Mukta,system-ui,sans-serif;color:var(--ink);background:var(--ind);padding-bottom:env(safe-area-inset-bottom,0)}
+.wall{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+h1,h2,h3{font-family:"Yatra One",Georgia,serif;font-weight:400;line-height:1.15;margin:0}
+a{color:inherit}button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+header{position:sticky;top:0;z-index:20;background:#14183fee;backdrop-filter:blur(6px);border-bottom:3px double var(--gold);padding-top:env(safe-area-inset-top,0)}
+.bar{max-width:1080px;margin:auto;padding:10px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px}
+.logo{font-family:"Yatra One",serif;font-size:28px;color:var(--gold);text-decoration:none;margin-right:auto}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{color:#fbf3e0;padding:6px 10px;border-radius:8px;text-decoration:none}
+nav a[aria-current=page]{background:var(--red)}
+nav a:hover{background:#ffffff22}
+#nadm{border:1.5px solid var(--gold);color:var(--gold)}
+.hero{position:relative;min-height:min(88vh,760px);overflow:hidden;display:grid;place-items:center;text-align:center;isolation:isolate;border-bottom:4px solid var(--gold);background:radial-gradient(ellipse at 50% 42%,#40298a 0,#14183f 55%,#070920 100%)}
+.hero[hidden]{display:none}
+.rays{position:absolute;inset:-40%;z-index:0;background:repeating-conic-gradient(from 0deg,#f0b42940 0 5deg,transparent 5deg 16deg);filter:blur(12px);-webkit-mask:radial-gradient(circle,#000 0,transparent 62%);mask:radial-gradient(circle,#000 0,transparent 62%);mix-blend-mode:screen;animation:spin 100s linear infinite}
+.mandala{position:absolute;inset:0;margin:auto;width:min(130vmin,920px);aspect-ratio:1;z-index:1;color:var(--gold);opacity:.8;animation:spin 170s linear infinite}
+.kal{position:absolute;width:clamp(70px,14vw,170px);z-index:1;color:var(--gold);transform:translateY(var(--py,0)) rotate(var(--r,0deg));animation:drift 7s ease-in-out infinite alternate;filter:drop-shadow(0 0 14px #f0b42999)}
+.k1{left:6%;top:14%}.k2{right:7%;top:9%;color:#e2563f;animation-delay:-3s}.k3{left:12%;bottom:9%;color:#3fbf8f;animation-delay:-5s}.k4{right:11%;bottom:11%}
+#dust{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+.hero-t{position:relative;z-index:3;padding:24px;max-width:720px;color:#fbf3e0;animation:rise 2.4s .7s both cubic-bezier(.2,.7,.2,1)}
+.hero-t h1{font-size:clamp(60px,14vw,150px);color:var(--gold);text-shadow:0 0 44px #f0b429aa,0 5px 0 #8a1f12}
+.hero-t p{font-size:clamp(17px,2.4vw,22px);margin:10px auto 24px;max-width:46ch}
+.film{position:absolute;left:0;right:0;height:14vh;background:#000;z-index:4;animation:film 2.2s .3s forwards ease-in-out}
+.film.t{top:0}.film.b{bottom:0}
+@keyframes spin{to{rotate:360deg}}@keyframes drift{to{translate:0 -26px}}
+@keyframes rise{from{opacity:0;scale:1.12;filter:blur(10px)}}@keyframes film{to{height:0}}
+main{max-width:1080px;margin:18px auto;padding:0 12px 40px}
+.panel{background:var(--panel);border:3px double var(--gold);border-radius:14px;padding:20px;box-shadow:0 0 0 4px var(--ind);margin-bottom:16px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+input,select,textarea{font:inherit;padding:9px 11px;border:1.5px solid var(--line);border-radius:8px;background:#fff;color:#2a1f14;min-width:0;width:100%}
+.tools input,.tools select{width:auto}
+.chip{border:1.5px solid var(--grn);background:none;color:var(--grn);padding:5px 13px;border-radius:99px}
+.chip[aria-pressed=true]{background:var(--grn);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.card{border:1.5px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;background:var(--panel)}
+.card img,.ph{display:block;width:100%;aspect-ratio:5/4;object-fit:cover}
+.ph{display:grid;place-items:center;background:var(--ind)}.ph svg{height:80%}
+.card .b{padding:12px;display:grid;gap:4px;flex:1}.card h3{font-size:19px}
+.mk,.note{color:var(--mute);font-size:15px}
+.row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:6px}
+.price{font-weight:600;font-size:18px}
+.btn{display:inline-block;background:var(--red);color:#fff;border:0;border-radius:9px;padding:9px 16px;font-weight:600;text-decoration:none}
+.btn:hover{background:#963024}.btn.alt{background:none;color:var(--ink);border:1.5px solid var(--ink)}.btn:disabled{opacity:.6}
+.heart{background:none;border:1.5px solid var(--line);border-radius:50%;width:40px;height:40px;font-size:20px;color:var(--red);line-height:1}
+.heart[aria-pressed=true]{background:var(--red);color:#fff;border-color:var(--red)}
+form{display:grid;gap:12px;max-width:420px}label{display:grid;gap:4px;font-weight:600}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.empty{text-align:center;padding:26px 10px;color:var(--mute)}
+.li{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}
+.li input{width:110px}.li button{border:1.5px solid var(--line);background:none;color:var(--ink);border-radius:6px;padding:5px 10px}
+#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0));transform:translateX(-50%);background:var(--grn);color:#fff;padding:10px 18px;border-radius:99px;z-index:40;opacity:0;pointer-events:none;transition:opacity .2s;max-width:92%;text-align:center}
+#toast.on{opacity:1}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.film{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="kalka" viewBox="0 0 100 150"><path d="M58 4C90 32 98 72 78 106c-16 28-52 42-66 14C2 98 22 70 46 74c20 3 22 24 8 28-10 3-16-6-9-11" fill="currentColor" fill-opacity=".2" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M60 34c18 20 20 46 8 66" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="1 7" stroke-linecap="round"/><circle cx="62" cy="66" r="5" fill="currentColor"/></symbol>
+<pattern id="wp" width="150" height="190" patternUnits="userSpaceOnUse"><rect width="150" height="190" fill="#14183f"/><use href="#kalka" x="10" y="10" width="50" height="75" color="#f0b429" opacity=".5"/><use href="#kalka" x="90" y="110" width="50" height="75" color="#c2331f" opacity=".7" transform="rotate(180 115 147)"/><circle cx="105" cy="40" r="3" fill="#f0b429"/><circle cx="35" cy="145" r="3" fill="#f0b429"/></pattern>
+</defs></svg>
+<svg class="wall" aria-hidden="true"><rect width="100%" height="100%" fill="url(#wp)"/></svg>
+<header><div class="bar">
+<a class="logo" href="#">Kalaghar</a>
+<nav aria-label="Main">
+<a href="#">Explore</a>
+<a href="#watchlist">Watchlist (<span id="wc">0</span>)</a>
+<a href="#account" id="nacc">Sign in</a>
+<a href="#admin" id="nadm">Admin</a>
+</nav></div></header>
+<section class="hero" id="hero">
+<div class="rays"></div>
+<svg class="mandala" id="mandala" viewBox="-100 -100 200 200" aria-hidden="true"></svg>
+<svg class="kal k1" viewBox="0 0 100 150" data-r="-18" aria-hidden="true"><use href="#kalka"/></svg>
+<svg class="kal k2" viewBox="0 0 100 150" data-r="200" aria-hidden="true"><use href="#kalka"/></svg>
+<svg class="kal k3" viewBox="0 0 100 150" data-r="30" aria-hidden="true"><use href="#kalka"/></svg>
+<svg class="kal k4" viewBox="0 0 100 150" data-r="160" aria-hidden="true"><use href="#kalka"/></svg>
+<canvas id="dust" aria-hidden="true"></canvas>
+<div class="hero-t"><h1>Kalaghar</h1><p>Textiles, pottery, paintings and jewellery, handmade across India and sent to you by the artisans themselves.</p><a class="btn" href="#" id="go">Explore the collection</a></div>
+<i class="film t"></i><i class="film b"></i>
+</section>
+<main id="app"></main>
+<div id="toast" role="status"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script>
+/* ============ 1. SETTINGS: fill these in (see README) ============
+   The Supabase "anon" key is meant to be public. Your data is protected by the rules in supabase-setup.sql. */
+const CFG = {
+  url: "",        // e.g. "https://abcdxyz.supabase.co"
+  key: "",        // Supabase anon public key
+  whatsapp: ""    // optional, with country code, e.g. "919876543210"
+};
+/* ================================================================= */
+const sb = CFG.url && CFG.key && window.supabase ? window.supabase.createClient(CFG.url, CFG.key) : null;
+const $ = s => document.querySelector(s);
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";");
+const rs = n => "₹" + Number(n).toLocaleString("en-IN");
+const safe = u => /^https:\/\//.test(u || "");
+const CATS = ["Textiles", "Pottery", "Paintings", "Jewellery", "Home décor"], TONES = ["#f0b429", "#e2563f", "#3fbf8f", "#8aa4ff", "#e58bd0"];
+const DEMO = [
+  ["Block-printed cotton dupatta", "Textiles", 1450, "Ayesha, Jaipur"], ["Blue pottery serving bowl", "Pottery", 980, "Ramesh, Jaipur"],
+  ["Madhubani fish painting", "Paintings", 2800, "Sunita, Madhubani"], ["Silver jhumka earrings", "Jewellery", 1900, "Kavita, Kutch"],
+  ["Kantha stitched throw", "Textiles", 3600, "Rina, Bolpur"], ["Terracotta diya set of six", "Home décor", 450, "Mohan, Kolkata"]
+].map((d, i) => ({ id: "d" + i, name: d[0], cat: d[1], price: d[2], maker: d[3] }));
+const SETUP = `<section class="panel"><h2>Almost there</h2><p>Accounts, watchlist and the admin area switch on once this site is connected to Supabase. Add your Supabase details at the top of index.html (steps are in the README).</p></section>`;
+let me = null, isAdmin = false, P = sb ? [] : DEMO, wish = new Set(), cat = "All", q = "", sort = "";
+
+function toast(t) { const e = $("#toast"); e.textContent = t; e.classList.add("on"); clearTimeout(toast.t); toast.t = setTimeout(() => e.classList.remove("on"), 2600); }
+const imgUrl = p => p.img ? CFG.url + "/storage/v1/object/public/crafts/" + encodeURIComponent(p.img) : "";
+function buy(p) {
+  if (safe(p.pay_link)) return `<a class="btn" href="${esc(p.pay_link)}" target="_blank" rel="noopener">Buy now</a>`;
+  const n = String(CFG.whatsapp).replace(/\D/g, "");
+  return n ? `<a class="btn" href="https://wa.me/${n}?text=${encodeURIComponent("Hi! I’d like to order: " + p.name + " (" + rs(p.price) + ")")}" target="_blank" rel="noopener">Order on WhatsApp</a>` : "";
+}
+function card(p) {
+  const w = wish.has(p.id), tone = TONES[p.id.charCodeAt(p.id.length - 1) % TONES.length];
+  const pic = p.img ? `<img src="${esc(imgUrl(p))}" alt="${esc(p.name)}" loading="lazy">` : `<div class="ph" style="color:${tone}"><svg viewBox="0 0 100 150"><use href="#kalka"/></svg></div>`;
+  return `<article class="card">${pic}<div class="b"><h3>${esc(p.name)}</h3><span class="mk">By ${esc(p.maker)}</span><div class="row"><span class="price">${rs(p.price)}</span><button class="heart" data-w="${esc(p.id)}" aria-pressed="${w}" aria-label="${w ? "Remove from" : "Add to"} watchlist">${w ? "♥" : "♡"}</button></div><div class="row">${buy(p)}</div></div></article>`;
+}
+function listHTML() {
+  const L = P.filter(p => (cat === "All" || p.cat === cat) && p.name.toLowerCase().includes(q))
+    .sort((a, b) => sort === "lo" ? a.price - b.price : sort === "hi" ? b.price - a.price : 0);
+  return L.length ? `<div class="grid">${L.map(card).join("")}</div>`
+    : `<p class="empty">${P.length ? "No crafts match that search. Try another word or choose All." : "New crafts are on their way. Check back soon."}</p>`;
+}
+const authForm = (id, label, pw) => `<form id="${id}">${id === "sf" ? `<label>Full name<input name="name" required autocomplete="name"></label>` : ""}<label>Email<input name="email" type="email" required autocomplete="email"></label><label>Password<input name="password" type="password" required minlength="8" autocomplete="${pw}"></label><button class="btn">${label}</button></form>`;
+function bind(id, fn) {
+  const f = $(id); if (!f) return;
+  f.onsubmit = async e => {
+    e.preventDefault(); const b = f.querySelector("button"); b.disabled = true;
+    try { await fn(Object.fromEntries(new FormData(f))); } catch (err) { toast(err.message || "Something went wrong. Please try again."); }
+    b.disabled = false;
+  };
+}
+const signIn = async d => { const r = await sb.auth.signInWithPassword({ email: d.email, password: d.password }); if (r.error) throw r.error; toast("Welcome back"); };
+const signUp = async d => {
+  const r = await sb.auth.signUp({ email: d.email, password: d.password, options: { data: { name: d.name } } });
+  if (r.error) throw r.error; toast(r.data.session ? "Account created" : "Check your email to confirm your account");
+};
+const who = () => me ? ((me.user_metadata && me.user_metadata.name) || me.email) : "";
+
+function render() {
+  const h = location.hash.slice(1), app = $("#app");
+  document.querySelectorAll("nav a").forEach(a => a.getAttribute("href") === "#" + h ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+  $("#hero").hidden = !!h;
+  $("#wc").textContent = wish.size;
+  $("#nacc").textContent = me ? who().split(" ")[0] : "Sign in";
+  $("#nadm").textContent = isAdmin ? "Admin ✓" : "Admin";
+  if (h === "watchlist") {
+    if (!sb) { app.innerHTML = SETUP; return; }
+    const l = P.filter(p => wish.has(p.id));
+    app.innerHTML = `<section class="panel"><h2>Your watchlist</h2>${l.length ? `<div class="grid" style="margin-top:14px">${l.map(card).join("")}</div>` : `<p class="empty">${me ? "Nothing saved yet. Tap ♡ on any craft to keep it here." : "Sign in to save crafts you love."}</p>`}</section>`;
+  } else if (h === "account") {
+    if (!sb) { app.innerHTML = SETUP; return; }
+    app.innerHTML = me
+      ? `<section class="panel"><h2>Namaste, ${esc(who())}</h2><p>Signed in as ${esc(me.email)}.</p><button class="btn alt" id="lo">Sign out</button></section>`
+      : `<div class="two"><section class="panel"><h2>Sign in</h2>${authForm("lf", "Sign in", "current-password")}</section><section class="panel"><h2>Create an account</h2>${authForm("sf", "Create account", "new-password")}</section></div>`;
+    bind("#lf", signIn); bind("#sf", signUp);
+  } else if (h === "admin") adminPage();
+  else {
+    app.innerHTML = `<section class="panel" id="shop"><h2>Explore the collection</h2><div class="tools"><input id="q" type="search" placeholder="Search crafts" aria-label="Search crafts" value="${esc(q)}"><select id="so" aria-label="Sort by price"><option value="">Newest first</option><option value="lo"${sort === "lo" ? " selected" : ""}>Price: low to high</option><option value="hi"${sort === "hi" ? " selected" : ""}>Price: high to low</option></select>${["All", ...CATS].map(c => `<button class="chip" data-c="${c}" aria-pressed="${c === cat}">${c}</button>`).join("")}</div><div id="list">${listHTML()}</div></section>`;
+    $("#q").oninput = e => { q = e.target.value.toLowerCase(); $("#list").innerHTML = listHTML(); };
+    $("#so").onchange = e => { sort = e.target.value; $("#list").innerHTML = listHTML(); };
+  }
+}
+
+async function addProduct(f) {
+  const d = new FormData(f), file = d.get("image"), T = { "image/jpeg": ".jpg", "image/png": ".png", "image/webp": ".webp" };
+  let img = null;
+  if (file && file.size) {
+    if (!T[file.type] || file.size > 4 * 1024 * 1024) throw new Error("Use a JPG, PNG or WebP photo under 4 MB.");
+    img = crypto.randomUUID() + T[file.type];
+    const u = await sb.storage.from("crafts").upload(img, file, { contentType: file.type }); if (u.error) throw u.error;
+  }
+  const link = String(d.get("pay_link") || "").trim();
+  if (link && !safe(link)) throw new Error("The payment link must start with https://");
+  const r = await sb.from("products").insert({ name: d.get("name").trim(), cat: d.get("cat"), price: Math.round(Number(d.get("price"))), maker: d.get("maker").trim(), img, pay_link: link || null });
+  if (r.error) throw r.error;
+}
+async function adminPage() {
+  const app = $("#app");
+  if (!sb) { app.innerHTML = SETUP; return; }
+  if (!me) { app.innerHTML = `<section class="panel"><h2>Admin sign in</h2><p class="note">For the shop owner only.</p>${authForm("lf", "Sign in", "current-password")}</section>`; bind("#lf", signIn); return; }
+  if (!isAdmin) { app.innerHTML = `<section class="panel"><h2>Admin</h2><p>This account isn’t the shop owner.</p><button class="btn alt" id="lo">Sign out</button></section>`; return; }
+  app.innerHTML = `<section class="panel"><h2>Add a product</h2><form id="af"><label>Product name<input name="name" required maxlength="80"></label><label>Category<select name="cat">${CATS.map(c => `<option>${c}</option>`).join("")}</select></label><label>Price in ₹<input name="price" type="number" min="1" step="1" required inputmode="numeric"></label><label>Maker and place<input name="maker" required maxlength="60"></label><label>Photo (JPG, PNG or WebP, up to 4 MB)<input name="image" type="file" accept="image/jpeg,image/png,image/webp"></label><label>Razorpay payment link (optional)<input name="pay_link" type="url" placeholder="https://rzp.io/..."></label><button class="btn">Add product</button></form></section>
+<section class="panel"><h2>Your products (${P.length})</h2>${P.length ? P.map(p => `<div class="li"><strong>${esc(p.name)}</strong><span><input type="number" min="1" value="${p.price}" id="pr${esc(p.id)}" aria-label="Price for ${esc(p.name)}"> <button data-ps="${esc(p.id)}">Save price</button> <button data-pd="${esc(p.id)}">Delete</button></span></div>`).join("") : `<p class="empty">No products yet. Add your first one above.</p>`}</section>
+<section class="panel"><button class="btn alt" id="lo">Sign out</button></section>`;
+  $("#af").onsubmit = async e => {
+    e.preventDefault(); const f = e.target, b = f.querySelector("button"); b.disabled = true; b.textContent = "Saving…";
+    try { await addProduct(f); await loadProducts(); toast("Product added"); adminPage(); }
+    catch (err) { toast(err.message || "Couldn’t save the product."); b.disabled = false; b.textContent = "Add product"; }
+  };
+}
+
+$("#app").onclick = async e => {
+  const t = e.target.closest("button"); if (!t) return; const d = t.dataset;
+  try {
+    if (d.c) { cat = d.c; render(); }
+    else if (d.w) {
+      if (!sb) { toast("Connect Supabase to turn on the watchlist"); return; }
+      if (!me) { toast("Sign in to save crafts"); location.hash = "#account"; return; }
+      if (wish.has(d.w)) { const r = await sb.from("wishlist").delete().eq("product_id", d.w); if (r.error) throw r.error; wish.delete(d.w); }
+      else { const r = await sb.from("wishlist").insert({ product_id: d.w }); if (r.error) throw r.error; wish.add(d.w); }
+      render();
+    }
+    else if (d.ps) {
+      const price = Math.round(Number($("#pr" + d.ps).value)); if (!(price > 0)) throw new Error("Enter a price above 0.");
+      const r = await sb.from("products").update({ price }).eq("id", d.ps); if (r.error) throw r.error;
+      await loadProducts(); toast("Price updated"); adminPage();
+    }
+    else if (d.pd) {
+      if (!t.dataset.s) { t.dataset.s = 1; t.textContent = "Tap again to delete"; return; }
+      const p = P.find(p => p.id === d.pd), r = await sb.from("products").delete().eq("id", d.pd); if (r.error) throw r.error;
+      if (p && p.img) sb.storage.from("crafts").remove([p.img]);
+      await loadProducts(); toast("Product deleted"); adminPage();
+    }
+    else if (t.id === "lo") { await sb.auth.signOut(); location.hash = "#"; }
+  } catch (err) { toast(err.message || "Something went wrong. Please try again."); }
+};
+
+async function loadProducts() {
+  if (!sb) return;
+  const r = await sb.from("products").select("*").order("created_at", { ascending: false });
+  if (!r.error) P = r.data;
+}
+async function loadMe() {
+  if (!sb) return;
+  const s = await sb.auth.getSession(); me = s.data.session ? s.data.session.user : null; isAdmin = false; wish = new Set();
+  if (me) {
+    const [a, w] = await Promise.all([sb.from("admins").select("user_id").maybeSingle(), sb.from("wishlist").select("product_id")]);
+    isAdmin = !!a.data; wish = new Set((w.data || []).map(r => r.product_id));
+  }
+}
+
+/* cinematic hero */
+(function () {
+  let s = '<g fill="none" stroke="currentColor" stroke-width=".5"><circle r="98"/><circle r="92" stroke-dasharray="1 3"/><circle r="30"/><circle r="22" stroke-dasharray="2 2"/></g>';
+  for (let i = 0; i < 16; i++) s += `<use href="#kalka" x="-9" y="-88" width="18" height="27" transform="rotate(${i * 22.5})" opacity=".85"/>`;
+  for (let i = 0; i < 8; i++) s += `<use href="#kalka" x="-7" y="-56" width="14" height="21" transform="rotate(${i * 45 + 22.5})" color="#e2563f"/>`;
+  $("#mandala").innerHTML = s;
+  const ks = document.querySelectorAll(".kal");
+  ks.forEach(k => k.style.setProperty("--r", k.dataset.r + "deg"));
+  addEventListener("scroll", () => ks.forEach((k, i) => k.style.setProperty("--py", scrollY * (.12 + i * .07) + "px")), { passive: true });
+  if (matchMedia("(prefers-reduced-motion:reduce)").matches) return;
+  const c = $("#dust"), g = c.getContext("2d"), ps = []; let w = 0, h = 0;
+  for (let i = 0; i < 70; i++) ps.push({ x: Math.random(), y: Math.random(), r: Math.random() * 2 + .6, s: Math.random() * .0005 + .00015, a: Math.random() * 6 });
+  (function f(t) {
+    if (!$("#hero").hidden) {
+      if (c.width !== c.offsetWidth || c.height !== c.offsetHeight) { w = c.width = c.offsetWidth; h = c.height = c.offsetHeight; }
+      g.clearRect(0, 0, w, h);
+      for (const p of ps) {
+        p.y -= p.s * 16; p.x += Math.sin(t / 2000 + p.a) * .0004; if (p.y < 0) p.y = 1;
+        g.fillStyle = `rgba(240,180,41,${.25 + .5 * Math.abs(Math.sin(t / 900 + p.a))})`;
+        g.beginPath(); g.arc(p.x * w, p.y * h, p.r, 0, 7); g.fill();
+      }
+    }
+    requestAnimationFrame(f);
+  })(0);
+})();
+
+$("#go").onclick = e => { e.preventDefault(); location.hash = ""; render(); $("#shop").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth" }); };
+addEventListener("hashchange", render);
+render();
+if (sb) {
+  sb.auth.onAuthStateChange(() => setTimeout(async () => { await loadMe(); render(); }, 0));
+  Promise.all([loadMe(), loadProducts()]).then(render);
+}
+</script>
+</body>
+</html>
